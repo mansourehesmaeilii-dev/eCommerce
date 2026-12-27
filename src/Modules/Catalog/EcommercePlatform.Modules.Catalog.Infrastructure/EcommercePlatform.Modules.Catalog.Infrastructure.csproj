@@ -2,7 +2,7 @@
   <ItemGroup>
     <ProjectReference Include="../../../BuildingBlocks/EcommercePlatform.BuildingBlocks.Infrastructure/EcommercePlatform.BuildingBlocks.Infrastructure.csproj" />
     <ProjectReference Include="../EcommercePlatform.Modules.Catalog.Application/EcommercePlatform.Modules.Catalog.Application.csproj" />
-    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="10.0.10" PrivateAssets="all" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="10.0.16" PrivateAssets="all" />
     <PackageReference Include="SkiaSharp" Version="4.153.1" />
     <PackageReference Include="SkiaSharp.NativeAssets.Linux.NoDependencies" Version="4.153.1" />
     <PackageReference Include="AWSSDK.S3" Version="4.0.104.11" />
